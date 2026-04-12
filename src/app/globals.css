@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050508;
+  --foreground: #e4e4e7;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* App shell: keeps HTML layers above the fixed WebGL layer compositing correctly */
+#__next {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 100dvh;
+  min-height: 100svh;
+  flex-direction: column;
+}
+
+@keyframes webos-mesh-drift {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(-6%, 4%, 0) rotate(2deg);
+  }
+}
+
+@keyframes webos-topo-pan {
+  0% {
+    transform: translate3d(-2%, 0, 0);
+  }
+  100% {
+    transform: translate3d(2%, -1.5%, 0);
+  }
+}

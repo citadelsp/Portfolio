@@ -1,0 +1,206 @@
+{
+  "generatedAt": "2026-04-12T21:24:05.681Z",
+  "source": "/Users/shubhampatel/Downloads/Portfolio",
+  "projects": [
+    {
+      "id": "ai-model-intelligence-dashboard",
+      "title": "AI Model Intelligence Dashboard",
+      "description": "Project files in AI Model Intelligence Dashboard.",
+      "tech": [],
+      "sourceZip": "AI Model Intelligence Dashboard",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "ai-presenter",
+      "title": "ai-presenter",
+      "description": "A full-stack web app that turns slide content into a **spoken AI presentation**: ElevenLabs reads a presenter script per slide, Whisper transcribes live audience questions, and **Claude Sonnet 4** answers aloud with the full deck as context. This repository is the **AI Presenter** app root: clone or open this folder on its own (it is not tied to any other codebase). - **Slide input**: Edit slides manually, bulk-paste blocks separated by `---`, or upload **`.pptx`** / **`.pdf`",
+      "tech": [],
+      "sourceZip": "ai-presenter",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "airdesk-hvac-ai-platform",
+      "title": "airdesk-hvac-ai-platform",
+      "description": "Project files in airdesk-hvac-ai-platform.",
+      "tech": [],
+      "sourceZip": "airdesk-hvac-ai-platform",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "algo-forex",
+      "title": "Algo Forex",
+      "description": "Project files in Algo Forex.",
+      "tech": [],
+      "sourceZip": "Algo Forex",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "alphaearth-land-intel",
+      "title": "alphaearth-land-intel",
+      "description": "See what your land is worth. Satellite intelligence for energy, minerals, and biomass across the United States. Built on Google DeepMind AlphaEarth Foundations (64-dimensional geospatial embeddings at 10m resolution, 2017-2024). | Module | Description | |--------|-------------| | Solar Site Intelligence | LCOE calculation, energy production forecast, 25-year cash flow and IRR | | Biomass and Waste Analysis | Crop residue estimation, biogas potential, electricity generation, C",
+      "tech": [],
+      "sourceZip": "alphaearth-land-intel",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "alphaearth-scout",
+      "title": "alphaearth-scout",
+      "description": "Satellite intelligence for renewable energy and sustainable development — powered by **Google DeepMind's AlphaEarth Foundations**. | Module | Description | |---|---| | 🔍 **Similarity Search** | Find locations with identical environmental conditions anywhere in India or the US. Use case: \"Where else has conditions like my biogas plant in Surat?\" | | 📊 **Change Detection** | Track land cover changes between 2017–2024 using embedding temporal analysis | | 🌾 **Crop Residue Est",
+      "tech": [],
+      "sourceZip": "alphaearth-scout",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "campaign-generator",
+      "title": "campaign_generator",
+      "description": "Project files in campaign_generator.",
+      "tech": [],
+      "sourceZip": "campaign_generator",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "cbg-ventures-ai",
+      "title": "CBG Ventures AI",
+      "description": "Project files in CBG Ventures AI.",
+      "tech": [],
+      "sourceZip": "CBG Ventures AI",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "eqix-short-thesis-dashboard",
+      "title": "EQIX Short Thesis Dashboard",
+      "description": "Project files in EQIX Short Thesis Dashboard.",
+      "tech": [],
+      "sourceZip": "EQIX Short Thesis Dashboard",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "fabricflow-ai",
+      "title": "FabricFlow AI",
+      "description": "Project files in FabricFlow AI.",
+      "tech": [],
+      "sourceZip": "FabricFlow AI",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "game-design-1",
+      "title": "Game Design 1",
+      "description": "Project files in Game Design 1.",
+      "tech": [],
+      "sourceZip": "Game Design 1",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "geoenergy-explorer-for-indian-cbg-solar",
+      "title": "GeoEnergy Explorer (For Indian CBG,Solar)",
+      "description": "Project files in GeoEnergy Explorer (For Indian CBG,Solar).",
+      "tech": [],
+      "sourceZip": "GeoEnergy Explorer (For Indian CBG,Solar)",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "gujarat-tdr-exchange",
+      "title": "Gujarat TDR Exchange",
+      "description": "Project files in Gujarat TDR Exchange.",
+      "tech": [],
+      "sourceZip": "Gujarat TDR Exchange",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "meridian-global-investment-intelligence",
+      "title": "Meridian — Global Investment Intelligence",
+      "description": "Project files in Meridian — Global Investment Intelligence.",
+      "tech": [],
+      "sourceZip": "Meridian — Global Investment Intelligence",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "microleague-rochester",
+      "title": "MicroLeague Rochester",
+      "description": "Project files in MicroLeague Rochester.",
+      "tech": [],
+      "sourceZip": "MicroLeague Rochester",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "personal-wiki",
+      "title": "personal-wiki",
+      "description": "An AI-powered personal Wikipedia built on [Andrej Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). Drop raw sources — articles, papers, notes, screenshots, Instagram reels, anything — and the LLM compiles them into a structured, interlinked markdown wiki that grows richer over time. **Not RAG. Compiled knowledge.** Unlike NotebookLM or ChatGPT uploads where the AI retrieves chunks and forgets them, this system compiles knowledge",
+      "tech": [],
+      "sourceZip": "personal-wiki",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "simonfish",
+      "title": "simonfish",
+      "description": "A Miro-inspired agent canvas simulation platform for Simon Business School. Simulate student placement, course enrollment, and career outcomes with 100+ diverse student personas. - **100+ Student Personas** - Diverse backgrounds (MBA, MS Finance, Executive MBA, International) - **Realistic Placement Logic** - Network building, applications, interviews, rejections - **State Machine** - Students move through: exploring → applying → interviewing → placed/rejected - **Scenarios**",
+      "tech": [],
+      "sourceZip": "simonfish",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "workflowos-ai-agency-os",
+      "title": "WorkFlowOS — AI Agency OS",
+      "description": "Project files in WorkFlowOS — AI Agency OS.",
+      "tech": [],
+      "sourceZip": "WorkFlowOS — AI Agency OS",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "zennet",
+      "title": "ZenNet",
+      "description": "Project files in ZenNet.",
+      "tech": [],
+      "sourceZip": "ZenNet",
+      "links": {
+        "repo": null
+      }
+    },
+    {
+      "id": "zip-files",
+      "title": "ZIP Files",
+      "description": "Project files in ZIP Files.",
+      "tech": [],
+      "sourceZip": "ZIP Files",
+      "links": {
+        "repo": null
+      }
+    }
+  ]
+}
