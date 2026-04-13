@@ -10,8 +10,8 @@ export function ScrollHint() {
       animate={{ opacity: 1 }}
       transition={{ delay: 1, duration: 0.6 }}
     >
-      Scroll the page — the 3D scene tracks your progress. Case studies
-      are the main story; the tunnel adds depth, not noise.
+      Scroll — the 3D scene tracks your progress. The venture grid is the
+      narrative; the tunnel adds depth, not noise.
     </motion.p>
   );
 }
