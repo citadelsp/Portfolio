@@ -55,22 +55,33 @@ npm start
 
 ## Publish to GitHub (new repo)
 
-From the project root, run the helper script in **Terminal.app** (or iTerm), not inside a restricted sandbox:
+1. Create an **empty** repository on [github.com/new](https://github.com/new) (no README, no `.gitignore`, no license — this project already has them).
+
+2. From the project folder, add the remote and push (replace `YOUR_GITHUB_USERNAME` and `portfolio` with yours):
 
 ```bash
 cd /Users/shubhampatel/Documents/Porfolio
-chmod +x scripts/init-github-repo.sh
-./scripts/init-github-repo.sh portfolio
-```
-
-Create an **empty** repository on [github.com/new](https://github.com/new) (no README, no license). Then add the remote and push:
-
-```bash
 git remote add origin https://github.com/YOUR_GITHUB_USERNAME/portfolio.git
 git push -u origin main
 ```
 
-Use SSH if you prefer: `git@github.com:YOUR_GITHUB_USERNAME/portfolio.git`.
+SSH:
+
+```bash
+git remote add origin git@github.com:YOUR_GITHUB_USERNAME/portfolio.git
+git push -u origin main
+```
+
+**If you do not have a local commit yet**, run the helper in **Terminal.app** (Cursor’s sandbox can block `git init` under some `Documents/` paths):
+
+```bash
+chmod +x scripts/init-github-repo.sh
+./scripts/init-github-repo.sh portfolio
+```
+
+**This machine:** Git may use a separate object directory (`gitdir` in `.git` → `~/.porfolio-git-dir`) so hooks can be created; `git push` from `Documents/Porfolio` still works. After the first successful push, you can `git clone` into a fresh folder elsewhere if you want a self-contained `.git` directory.
+
+**Git version:** If `git commit` fails with `unknown option 'trailer'`, use Apple Git (`/usr/bin/git`) or upgrade the older `/usr/local/bin/git` on your PATH.
 
 ## Notes
 

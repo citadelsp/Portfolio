@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 import "lenis/dist/lenis.css";
 import "./globals.css";
 
@@ -13,10 +13,15 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
-  title: "Shubham Patel — AI strategist & builder",
+  title: "Shubham Patel — AI layer for the physical world",
   description:
-    "AI strategist and builder: ambiguous business problems into deployable AI products, experiments, and workflows. Consulting, prototyping, market insight.",
+    "Predictive data systems and multi-agent AI for heavy industry, commercial real estate, renewables, and circular supply chains.",
 };
 
 export default function RootLayout({
@@ -27,11 +32,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <body
-        className="min-h-full flex flex-col bg-[#050508] text-zinc-100 antialiased"
+        className="min-h-full flex flex-col bg-[#030406] text-zinc-100 antialiased"
         suppressHydrationWarning
       >
         {children}

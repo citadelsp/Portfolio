@@ -4,19 +4,11 @@ import { CanvasShell } from "@/components/canvas/CanvasShell";
 import { ProjectsLoader } from "@/components/ProjectsLoader";
 import { LenisProvider } from "@/components/lenis/LenisProvider";
 import { ScrollTriggerBridge } from "@/components/scroll/ScrollTriggerBridge";
-import { AboutSection } from "@/components/sections/AboutSection";
 import { ContactSection } from "@/components/sections/ContactSection";
-import { CurrentFocus } from "@/components/sections/CurrentFocus";
-import { EducationResume } from "@/components/sections/EducationResume";
-import { ExperienceTimeline } from "@/components/sections/ExperienceTimeline";
-import { FeaturedCaseStudies } from "@/components/sections/FeaturedCaseStudies";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { ProjectLibrarySection } from "@/components/sections/ProjectLibrarySection";
-import { HowIThink } from "@/components/sections/HowIThink";
-import { SelectedOutcomes } from "@/components/sections/SelectedOutcomes";
+import { InfrastructureBentoSection } from "@/components/sections/InfrastructureBentoSection";
 import { SiteNav } from "@/components/sections/SiteNav";
-import { SkillsSection } from "@/components/sections/SkillsSection";
-import { WhatIDo } from "@/components/sections/WhatIDo";
+import { GridBackground } from "@/components/ui/GridBackground";
 import { LoadingScreen } from "@/components/ui/LoadingScreen";
 import { ProjectOverlay } from "@/components/ui/ProjectOverlay";
 import { ReadabilityScrim } from "@/components/ui/ReadabilityScrim";
@@ -35,6 +27,7 @@ export function PortfolioHome() {
             <CanvasShell />
           </div>
 
+          <GridBackground />
           <ReadabilityScrim />
 
           <div
@@ -45,16 +38,7 @@ export function PortfolioHome() {
             <ProjectsLoader />
             <SiteNav />
             <HeroSection />
-            <SelectedOutcomes />
-            <WhatIDo />
-            <CurrentFocus />
-            <FeaturedCaseStudies />
-            <ProjectLibrarySection />
-            <ExperienceTimeline />
-            <HowIThink />
-            <SkillsSection />
-            <AboutSection />
-            <EducationResume />
+            <InfrastructureBentoSection />
             <ContactSection />
           </div>
 

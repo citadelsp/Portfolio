@@ -8,90 +8,56 @@ export function HeroSection() {
       id="hero"
       className="pointer-events-auto relative z-10 flex min-h-[100dvh] flex-col justify-end px-6 pb-20 pt-24 md:px-12 md:pb-28 md:pt-32"
     >
-      {/* Readability over WebGL */}
       <div
-        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#050508]/95 via-[#050508]/85 to-[#050508]/55"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#030406]/88 via-[#030406]/55 to-transparent"
         aria-hidden
       />
-      <div className="relative mx-auto w-full max-w-4xl">
+      <div className="relative mx-auto w-full max-w-5xl">
         <motion.p
-          className="text-[11px] font-medium uppercase tracking-[0.28em] text-cyan-500/90"
+          className="text-[11px] font-semibold uppercase tracking-[0.24em] text-emerald-400 md:text-xs"
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          Founder–operator · AI strategy &amp; systems
+          🟢 System status: Deploying B2B infrastructure
         </motion.p>
         <motion.h1
-          className="mt-4 text-4xl font-light tracking-tight text-zinc-50 md:text-6xl md:leading-[1.08]"
+          className="font-display mt-5 text-4xl font-bold leading-[1.05] tracking-tight text-zinc-50 sm:text-5xl md:text-7xl lg:text-8xl"
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.05 }}
         >
-          Shubham Patel
+          Building the AI Layer for the Physical World.
         </motion.h1>
         <motion.p
-          className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-200 md:text-xl"
+          className="mt-8 max-w-3xl text-base leading-relaxed text-zinc-400 md:text-lg md:leading-relaxed"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.12, duration: 0.5 }}
         >
-          AI strategist and builder focused on turning ambiguous business problems
-          into deployable AI products, experiments, and workflows.
+          I am Shubham Patel. I engineer predictive data systems and multi-agent
+          AI to solve bottlenecks in Heavy Industry, Commercial Real Estate,
+          Renewables, and Circular Supply Chains.
         </motion.p>
-        <motion.div
-          className="mt-5 max-w-2xl space-y-2 text-sm leading-relaxed text-zinc-400 md:text-[15px]"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.18, duration: 0.5 }}
-        >
-          <p>MS in AI in Business at Simon Business School.</p>
-          <p>
-            Experience across AI consulting, experimentation, market research,
-            and decision support — building practical systems in ambiguous
-            environments.
-          </p>
-        </motion.div>
         <motion.div
           className="mt-10 flex flex-wrap gap-3"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 0.25, duration: 0.5 }}
+          transition={{ delay: 0.22, duration: 0.5 }}
         >
           <a
-            href="#featured"
-            className="rounded-full bg-cyan-500/90 px-7 py-3 text-sm font-medium text-[#050508] transition hover:bg-cyan-400"
+            href="#ventures"
+            className="rounded-full bg-emerald-400 px-7 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-emerald-300"
           >
-            Case studies
+            View Active Ventures
           </a>
           <a
-            href="#projects"
-            className="rounded-full border border-white/25 bg-white/10 px-7 py-3 text-sm font-medium text-zinc-100 transition hover:border-cyan-400/40 hover:bg-white/15"
+            href="#thesis"
+            className="rounded-full border border-gray-800 bg-black/50 px-7 py-3 text-sm font-semibold text-zinc-100 backdrop-blur-md transition hover:border-zinc-600 hover:bg-black/60"
           >
-            All projects
-          </a>
-          <a
-            href="#credentials"
-            className="rounded-full border border-white/20 bg-white/5 px-7 py-3 text-sm font-medium text-zinc-100 transition hover:border-white/35 hover:bg-white/10"
-          >
-            Download resume
-          </a>
-          <a
-            href="#contact"
-            className="rounded-full border border-white/10 px-7 py-3 text-sm text-zinc-300 transition hover:border-zinc-500"
-          >
-            Contact me
+            Read My 2040 Thesis
           </a>
         </motion.div>
-        <motion.p
-          className="mt-10 max-w-3xl border-t border-white/10 pt-8 text-[11px] font-medium uppercase tracking-[0.2em] text-zinc-500 md:text-xs"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.35, duration: 0.5 }}
-        >
-          AI consulting · Product thinking · Rapid prototyping · Market
-          research · Early-stage execution
-        </motion.p>
       </div>
     </header>
   );
